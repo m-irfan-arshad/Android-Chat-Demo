@@ -1,4 +1,4 @@
-![enter image description here](https://i.ibb.co/bdv7rMk/Group-1.png)
+
 # 📱 Android-Chat-Demo
 
 
